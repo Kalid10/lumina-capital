@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Capital PLC",
+  "description": "Professional investment advisory, market research, and strategic consulting for Ethiopia's emerging capital markets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
